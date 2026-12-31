@@ -248,18 +248,6 @@
                         <td>1 m</td>
                         <td>Holzlängen, Raummaße</td>
                     </tr>
-                    <tr>
-                        <td>Zoll</td>
-                        <td>inch / ”</td>
-                        <td>2,54 cm</td>
-                        <td>Zollstock, importiertes Holz</td>
-                    </tr>
-                    <tr>
-                        <td>Fuß</td>
-                        <td>foot / ’</td>
-                        <td>30,48 cm</td>
-                        <td>selten, importierte Möbel</td>
-                    </tr>
                 </table>
                 
                 <h2 style="color: #8B4513; margin: 30px 0 20px 0;">⚖️ Gewichtseinheiten</h2>
@@ -281,12 +269,6 @@
                         <td>kg</td>
                         <td>1 kg</td>
                         <td>Holzstücke, Paket</td>
-                    </tr>
-                    <tr>
-                        <td>Pfund</td>
-                        <td>lbs</td>
-                        <td>0,4536 kg</td>
-                        <td>importiertes Holz, Werkzeug</td>
                     </tr>
                     <tr>
                         <td>Tonne</td>
@@ -330,15 +312,12 @@
         const lengthUnits = {
             'mm': { name: 'Millimeter', toM: 0.001 },
             'cm': { name: 'Zentimeter', toM: 0.01 },
-            'm': { name: 'Meter', toM: 1 },
-            'inch': { name: 'Zoll', toM: 0.0254 },
-            'foot': { name: 'Fuß', toM: 0.3048 }
+            'm': { name: 'Meter', toM: 1 }
         };
         
         const weightUnits = {
             'g': { name: 'Gramm', toKg: 0.001 },
             'kg': { name: 'Kilogramm', toKg: 1 },
-            'lbs': { name: 'Pfund', toKg: 0.45359237 },
             't': { name: 'Tonne', toKg: 1000 }
         };
         

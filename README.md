@@ -15,13 +15,10 @@ Eine interaktive Web-Anwendung zum Üben von Einheitenumrechnungen für **Fachpr
 - Millimeter (mm)
 - Zentimeter (cm)
 - Meter (m)
-- Zoll (inch)
-- Fuß (foot)
 
 ### Gewichte
 - Gramm (g)
 - Kilogramm (kg)
-- Pfund (lbs)
 - Tonne (t)
 
 ## Verwendung
